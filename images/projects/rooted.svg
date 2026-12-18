@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rooted for the Bar">
+  <rect width="512" height="512" rx="112" fill="#24504a"/>
+  <!-- ground line -->
+  <path d="M96 286h320" stroke="#e8d6b0" stroke-width="14" stroke-linecap="round"/>
+  <!-- stem and leaves -->
+  <path d="M256 286V170" stroke="#f8f5ef" stroke-width="20" stroke-linecap="round"/>
+  <path d="M256 196c-8-52-52-82-104-78 4 52 44 86 104 78z" fill="#9fd1c4"/>
+  <path d="M256 168c10-56 58-88 116-84-4 58-50 94-116 84z" fill="#f8f5ef"/>
+  <!-- roots -->
+  <path d="M256 286v92M256 316c-22 20-52 26-80 54M256 316c22 20 52 26 80 54M256 350c-12 16-30 24-44 44M256 350c12 16 30 24 44 44"
+        fill="none" stroke="#e8d6b0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

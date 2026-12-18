@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16294a"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <linearGradient id="g" x1="60" y1="60" x2="452" y2="452" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5eead4"/><stop offset="0.5" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  
+  <line x1="256.0" y1="188.4" x2="256.0" y2="27.2" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="303.8" y1="208.2" x2="417.8" y2="94.2" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="323.6" y1="256.0" x2="484.8" y2="256.0" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="303.8" y1="303.8" x2="417.8" y2="417.8" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="256.0" y1="323.6" x2="256.0" y2="484.8" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="208.2" y1="303.8" x2="94.2" y2="417.8" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="188.4" y1="256.0" x2="27.2" y2="256.0" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <line x1="208.2" y1="208.2" x2="94.2" y2="94.2" stroke="url(#g)" stroke-width="28.6" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="153.4" fill="none" stroke="url(#g)" stroke-width="33.8"/>
+  <circle cx="256" cy="256" r="75.4" fill="#0b1220" stroke="url(#g)" stroke-width="15.6"/>
+  <polygon points="230.0,220.9 230.0,283.3 245.6,269.0 256.0,293.7 267.7,288.5 257.3,265.1 278.1,265.1" fill="#f8fafc" stroke="#0b1220" stroke-width="3.9" stroke-linejoin="round"/>
+</svg>

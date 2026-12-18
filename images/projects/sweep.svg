@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Sweep">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F8F5A"/>
+      <stop offset="1" stop-color="#0E6E80"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <!-- treemap tiles -->
+  <rect x="88" y="104" width="196" height="196" rx="26" fill="#ffffff" opacity=".95"/>
+  <rect x="304" y="104" width="120" height="92" rx="22" fill="#ffffff" opacity=".8"/>
+  <rect x="304" y="216" width="120" height="84" rx="22" fill="#ffffff" opacity=".55"/>
+  <!-- the sweep: a tile sliding out on a broom stroke -->
+  <path d="M96 392 C 200 330, 300 330, 416 392" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="30" stroke-linecap="round"/>
+  <path d="M150 412 l-24 30 M214 404 l-10 36 M286 404 l10 36 M352 412 l24 30" stroke="#ffffff" stroke-opacity=".65" stroke-width="16" stroke-linecap="round"/>
+</svg>

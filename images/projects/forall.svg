@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Everything">
+  <rect width="1024" height="1024" rx="230" fill="#050a07"/>
+  <g fill="#7cff9b">
+    <polygon points="227,262 295,262 417,583 539,262 607,262 417,762"/>
+    <polygon points="330.8,372 503.2,372 480.4,432 353.6,432"/>
+    <rect x="647" y="702" width="150" height="60">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

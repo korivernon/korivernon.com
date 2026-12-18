@@ -1374,6 +1374,877 @@
       ],
       "image": "",
       "icon": ""
+    },
+    {
+      "id": "applypilot",
+      "symbol": "APPL",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ApplyPilot",
+      "summary": "A job-application platform that tracks, drafts and follows up on applications.",
+      "description": "ApplyPilot organizes a job search: roles and companies, tailored resumes and cover letters, contacts and cold outreach, follow-ups, and a pipeline view. It reads Gmail for replies and interview requests, and AI work is kicked off from the app or Claude Code, never on its own.",
+      "category": "AI & Automation",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "Gmail API",
+        "Claude API",
+        "LaTeX"
+      ],
+      "start": "2026-10",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://applypilot.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/applypilot"
+        }
+      ],
+      "icon": "images/projects/applypilot.svg",
+      "conviction": 5,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "cd98d4539d0e"
+    },
+    {
+      "id": "forall",
+      "symbol": "FORA",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Forall",
+      "summary": "My everything-app: calendar, reminders, packages, trips, gym and a scratch pad in one place.",
+      "description": "Forall pulls a life into one calendar: plans, flights worked into trips, birthdays from contacts, reminders, packages on the way, gym sessions, a commute with live subway times, a travel map of where I've been, and an encrypted vault. It syncs from Gmail and Google Calendar and talks to the other apps over MCP.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "SwiftUI",
+        "MCP",
+        "Leaflet",
+        "CoreLocation"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/forall"
+        }
+      ],
+      "icon": "images/projects/forall.svg",
+      "conviction": 5,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "15d52a0c40a4"
+    },
+    {
+      "id": "helm",
+      "symbol": "HELM",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Helm",
+      "summary": "My own remote desktop, with an AI that can take the wheel.",
+      "description": "Helm is a TeamViewer of my own: a relay, a web client, a Mac host, and agents for Linux and Windows (a native Rust service). I can reach any of my machines from a browser or phone, and an AI task runner can operate a desktop while I watch and take over at any time.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "Rust",
+        "WebRTC/WebSocket",
+        "MCP",
+        "OAuth"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://helm.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/helm"
+        }
+      ],
+      "icon": "images/projects/helm.svg",
+      "conviction": 5,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "71365ec7de24"
+    },
+    {
+      "id": "common-grounds",
+      "symbol": "COMM",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Common Grounds",
+      "summary": "A log of every meeting and coffee chat: who, what was said, and what to do next.",
+      "description": "Common Grounds keeps the advice people give me. Log a meeting (typed notes or photos of handwritten pages), and AI turns it into a summary, takeaways and to-dos, researches the person, and drafts thank-you notes. Contact cards are read from a photo, reminders nudge follow-ups, and a next-meeting Live Activity sits on the Lock Screen.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "SwiftUI",
+        "Claude API",
+        "Apple Vision",
+        "LaTeX",
+        "MCP"
+      ],
+      "start": "2026-10",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/common-grounds"
+        }
+      ],
+      "icon": "images/projects/common-grounds.svg",
+      "conviction": 5,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "adb5b0dd604d"
+    },
+    {
+      "id": "modelsuite",
+      "symbol": "MODE",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Model Suite",
+      "summary": "A gallery of question-driven forecasting models, each with its own write-up.",
+      "description": "Model Suite answers specific questions with models: each one has inputs, a live probability, a LaTeX document explaining it, experiments, and an Ask box. It also has a forecasting tab for superforecasting-style practice and studies with verdicts and evidence.",
+      "category": "AI & Automation",
+      "stack": [
+        "Python",
+        "LaTeX",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://models.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/modelsuite"
+        }
+      ],
+      "icon": "images/projects/modelsuite.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "48b6f01f04ac"
+    },
+    {
+      "id": "propertyiq",
+      "symbol": "PROP",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "PropertyIQ",
+      "summary": "Real-estate underwriting: deal math, project briefs and renovation scopes from photos.",
+      "description": "PropertyIQ underwrites real-estate deals from a spec: rent rolls, expenses, financing and returns, shared with groups. AI reads deals, writes project briefs, scopes renovations from photos and mocks up rooms with real products and prices.",
+      "category": "AI & Automation",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://propertyiq.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/propertyiq"
+        }
+      ],
+      "icon": "images/projects/propertyiq.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "be27d09c5fab"
+    },
+    {
+      "id": "marginalia",
+      "symbol": "MARG",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Marginalia",
+      "summary": "A Notability-style notebook and PDF annotator that syncs everywhere.",
+      "description": "Marginalia is for handwriting: notebooks on lined, grid or dot paper and PDFs to mark up, filed in colored subjects, synced so ink on the iPad shows on the Mac a second later. AI reviews notes, checks claims against sources and types them up in LaTeX.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "JavaScript canvas",
+        "SwiftUI",
+        "LaTeX"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://marginalia.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/marginalia"
+        }
+      ],
+      "icon": "images/projects/marginalia.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "66ca404b570d"
+    },
+    {
+      "id": "spotter",
+      "symbol": "SPOT",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Spotter",
+      "summary": "A workout tracker: routines, sets, progress, and AI coaching.",
+      "description": "Spotter tracks workouts like Hevy without the social feed: routines, sets and weights, progress charts, Hevy sync, gym machines identified from photos, workouts planned by AI, and form checks from video.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://spotter.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/spotter"
+        }
+      ],
+      "icon": "images/projects/spotter.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "7928757deca0"
+    },
+    {
+      "id": "blackbook",
+      "symbol": "LITT",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Little Black Book",
+      "summary": "Contacts as business cards, with how we met.",
+      "description": "Little Black Book shows every contact as a card with how we met, groups, and cleanup help: capitalization, duplicates, companies and lookups queued for AI.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "SwiftUI",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://blackbook.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/blackbook"
+        }
+      ],
+      "icon": "images/projects/blackbook.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "d870c9942d36"
+    },
+    {
+      "id": "forkast",
+      "symbol": "FORK",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Forkast",
+      "summary": "Eat in or eat out: meal plans, fridge scans, restaurants and reservations.",
+      "description": "Forkast plans food: scan the fridge for dinner ideas, build a week's meal plan, fill a grocery cart, find new restaurants and get help with reservations.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://forkast.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/forkast"
+        }
+      ],
+      "icon": "images/projects/forkast.svg",
+      "conviction": 4,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "25c6a53eb553"
+    },
+    {
+      "id": "harbor",
+      "symbol": "HARB",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Harbor",
+      "summary": "My own Drive and Photos, stored on my own computers.",
+      "description": "Harbor replaces Google Drive and Google Photos: one server holds the catalog (files, folders, versions, photo details, faces, shares) and the bytes live on storage computers, each file kept on as many of them as I choose.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "aiohttp",
+        "SQLite",
+        "WebSocket"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://drive.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/harbor"
+        }
+      ],
+      "icon": "images/projects/harbor.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "4a21175a8340"
+    },
+    {
+      "id": "ahia-ai",
+      "symbol": "AHAA",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ahïa AI",
+      "summary": "My own models in one place: local models next to Claude and ChatGPT.",
+      "description": "A chat app that runs local models on my own server alongside Claude and ChatGPT for anyone who brings keys: chats and projects, streamed answers, and Compare to see another model's answer side by side.",
+      "category": "AI & Automation",
+      "stack": [
+        "Python",
+        "Ollama",
+        "Claude API",
+        "OpenAI API"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://ai.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/ahia-ai"
+        }
+      ],
+      "icon": "images/projects/ahia-ai.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "8d2b96507879"
+    },
+    {
+      "id": "ahia-id",
+      "symbol": "AHAI",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ahïa ID",
+      "summary": "One sign-in for every ahiasolutions app.",
+      "description": "ahïa ID gives every app the same username, password and PIN. Each app keeps its own sign-in screen, Face ID and sessions and asks ahïa ID first; app-to-app assertions let one app act for me in another without pasting codes.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "Postgres"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/ahia-id"
+        }
+      ],
+      "icon": "",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "c3294d258df0"
+    },
+    {
+      "id": "ahia-search",
+      "symbol": "AHAS",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ahïa Search",
+      "summary": "A search engine over free sources, with a reader and an API.",
+      "description": "ahïa Search queries free, keyless sources (news, encyclopedias, maps, Q&A, papers, books, weather) plus its own full-text index of feeds and pages it reads, with a headless-browser reader and an API for search, fetch and crawls.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "SQLite FTS5",
+        "Playwright"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/ahia-search"
+        }
+      ],
+      "icon": "images/projects/ahia-search.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "d893cd1cd6d2"
+    },
+    {
+      "id": "quant-prep",
+      "symbol": "QUAN",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Quant Prep",
+      "summary": "A quant interview trainer that drills what I get wrong.",
+      "description": "Practice and mock-interview questions in probability, statistics, markets and brainteasers, with answers graded by AI and content retargeted at misses.",
+      "category": "AI & Automation",
+      "stack": [
+        "Python",
+        "Flask",
+        "Claude API"
+      ],
+      "start": "2026-09",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/quant-prep"
+        }
+      ],
+      "icon": "images/projects/quant-prep.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "1351cce7e81b"
+    },
+    {
+      "id": "rooted",
+      "symbol": "ROOT",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Rooted for the Bar",
+      "summary": "An invite-only bar-prep app with a staff dashboard.",
+      "description": "A bar-exam prep PWA built from a client's brief for a community of law graduates: invite-only accounts, study content, progress, and a staff dashboard, with an iPhone app and Face ID.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres",
+        "SwiftUI"
+      ],
+      "start": "2026-10",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/rooted"
+        }
+      ],
+      "icon": "images/projects/rooted.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "65d469f3e5dd"
+    },
+    {
+      "id": "practicelaunch360",
+      "symbol": "PRAC",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "PracticeLaunch 360",
+      "summary": "Business planning for physicians opening a practice.",
+      "description": "A planning app for physicians launching a practice: the plan, the numbers and the steps, with an in-app feedback lightbulb whose items are implemented, deployed and announced in a What's new note.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "Flask",
+        "Postgres"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://practicelaunch.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/practicelaunch360"
+        }
+      ],
+      "icon": "images/projects/practicelaunch360.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "8be1a0bdb1f0"
+    },
+    {
+      "id": "chatvel",
+      "symbol": "CHAT",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ChatVel",
+      "summary": "A travel chat app built for a friend: trips, itineraries and who's traveling now.",
+      "description": "ChatVel is a travel chat app: traveler status worked out from GPS and ID automatically, trips, AI itineraries, auto-translate and a guided tour, with an iPhone app.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "Postgres",
+        "SwiftUI",
+        "Claude API"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://chatvel.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/chatvel"
+        }
+      ],
+      "icon": "images/projects/chatvel.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "6ddef0336c3a"
+    },
+    {
+      "id": "sweep",
+      "symbol": "SWEE",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Sweep",
+      "summary": "Find what's filling your Mac, decide what goes, tidy the rest.",
+      "description": "Sweep maps the home folder, explains in plain sentences where the space went, lists what can go for a yes or no on each, moves the yeses to the Trash, measures the win, and files loose Desktop and Downloads files. It only reads until you press a button.",
+      "category": "Tools",
+      "stack": [
+        "Python"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://sweep.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/sweep"
+        }
+      ],
+      "icon": "images/projects/sweep.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "c917c26a93dd"
+    },
+    {
+      "id": "snaptrade-server",
+      "symbol": "POM2",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "POMTrader SnapTrade server",
+      "summary": "Run your own SnapTrade connection for POMTrader, under your own keys.",
+      "description": "A small server a person runs on their own computer: it dials out to POMTrader, pairs with a one-time code and a fingerprint approved by PIN, signs every message, and enforces its own trading policy, so brokerage data stays under the person's own SnapTrade account.",
+      "category": "Trading",
+      "stack": [
+        "Python",
+        "Ed25519",
+        "WebSocket",
+        "SnapTrade"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/snaptrade-server"
+        }
+      ],
+      "icon": "",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "fa0dc8268539"
+    },
+    {
+      "id": "topgun",
+      "symbol": "TOPG",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Top Gun Towing & Autobody",
+      "summary": "A towing and autobody shop's site with a staff app.",
+      "description": "A two-sided site for a towing and autobody business, with a staff app and an inline editor.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "HTML"
+      ],
+      "start": "2026-10",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/topgun"
+        }
+      ],
+      "icon": "images/projects/topgun.png",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "f2ec850814b8"
+    },
+    {
+      "id": "projects",
+      "symbol": "AHAP",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ahïa Projects",
+      "summary": "This site: every project in one place, measured from the code itself.",
+      "description": "A portfolio of my projects with screenshots, features and figures scanned from each repo (lines of code, commits, when it began), plus an API so my other apps have context on what I've built.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "Flask",
+        "JavaScript"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://projects.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/projects"
+        }
+      ],
+      "icon": "images/projects/projects.svg",
+      "conviction": 3,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "71262ae57008"
+    },
+    {
+      "id": "kfinance",
+      "symbol": "KFIN",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "kfinance",
+      "summary": "A small Python market-data helper written after hitting Yahoo Finance rate limits.",
+      "description": "A small Python experiment for fetching market data, started after the developer ran into rate limits on Yahoo Finance. The repo holds a single market data module and a test script, about 200 lines in all, committed in one go.",
+      "category": "Trading",
+      "stack": [
+        "Python"
+      ],
+      "start": "2025-06",
+      "status": "shipped",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/kfinance"
+        }
+      ],
+      "icon": "",
+      "conviction": 2,
+      "hidden": true,
+      "source": "projects",
+      "syncHash": "ca3dbfcd2a87"
+    },
+    {
+      "id": "marsh-astrology",
+      "symbol": "MARS",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Marsh Astrology",
+      "summary": "A single-page HTML site started for an astrology project, created in one day",
+      "description": "A small static web page for an astrology-themed site. The repo holds one HTML file of about 50 lines and a placeholder README, so it reads as an early start or quick experiment, not a finished site.",
+      "category": "Tools",
+      "stack": [
+        "HTML"
+      ],
+      "start": "2024-06",
+      "status": "shipped",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/marsh-astrology"
+        }
+      ],
+      "icon": "",
+      "conviction": 2,
+      "hidden": true,
+      "source": "projects",
+      "syncHash": "f4c5cdfce9c4"
+    },
+    {
+      "id": "resume-clicks",
+      "symbol": "RESU",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Resume Clicks",
+      "summary": "A small server that logs clicks on resume links from a personal site and reports them to an admin page.",
+      "description": "A single-file Python service that records clicks on resume links shared from a personal website. The site sends a beacon on each click, and an admin screen pulls click counts over a chosen number of days. Visitors are stored only as a salted hash of IP and browser, so no raw IP addresses are kept.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "SQLite"
+      ],
+      "start": "2026-11",
+      "status": "live",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://resume-clicks.ahiasolutions.com"
+        },
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/resume-clicks"
+        }
+      ],
+      "icon": "",
+      "conviction": 2,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "cc0f41353e2d"
+    },
+    {
+      "id": "practice-automation",
+      "symbol": "PRA2",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "Practice Automation",
+      "summary": "Front- and back-office automation for a medical practice, with all AI running on the practice's own computer.",
+      "description": "A web app that handles the administrative work of a two-office gastroenterology practice: phone answering, scheduling, referral intake, patient message sorting, a visit scribe, work queues and inventory. It stops at clinical judgment, and each workflow lists what the software does and what stays with people. Language, speech and page reading all run locally, and patient data is encrypted per record behind a HIPAA go-live gate. Built for a client and designed so another practice can be added without code changes.",
+      "category": "Web",
+      "stack": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "Ollama",
+        "Qwen 3.5 4B",
+        "Whisper",
+        "Apple Vision",
+        "AES-256-GCM"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/practice-automation"
+        }
+      ],
+      "icon": "images/projects/practice-automation.svg",
+      "conviction": 2,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "903aa1582ca8"
+    },
+    {
+      "id": "compute",
+      "symbol": "AHAC",
+      "featured": false,
+      "image": "",
+      "end": null,
+      "name": "ahïa Compute",
+      "summary": "One API for renting GPU boxes across providers, with cost tracking, auto-shutdown and model testing",
+      "description": "A self-hosted service that puts rented GPU machines from Vast.ai, several smaller providers, or any SSH-reachable box behind one API and web page. It tracks spend per box, enforces budgets, time limits and idle timers, and stops and wipes boxes automatically. Before any test runs, it shows what data would leave the local machine and who could see it, then waits for approval. It can join a box to the developer's ahïa assistant system, load models with Ollama, benchmark them, and grade them on trading test cases.",
+      "category": "Tools",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "Ollama",
+        "Vast.ai API",
+        "SSH",
+        "pytest",
+        "PWA"
+      ],
+      "start": "2026-12",
+      "status": "live",
+      "links": [
+        {
+          "label": "Details",
+          "url": "https://projects.ahiasolutions.com/p/compute"
+        }
+      ],
+      "icon": "images/projects/compute.svg",
+      "conviction": 2,
+      "hidden": false,
+      "source": "projects",
+      "syncHash": "495148034f05"
     }
   ],
   "experience": [
